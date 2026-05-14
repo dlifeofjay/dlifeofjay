@@ -1,14 +1,7 @@
 Hi there 👋
 
-I’m Jay, a Data Scientist, Machine Learning Engineer, and Business Intelligence Analyst passionate about turning data into intelligent systems that drive business strategy.
+I’m Jay, a Data Scientist, I love solving problems that matters especially in business, from marketing analytics, time series forecasting, behavioral analytics, fraud and anomaly detection, customer segmentation and profiling, and other predictive analytics project.
 
-🔭 I build solutions that connect business logic with machine learning and automation, from KPI dashboards to AI-powered assistants.
-🌱 Currently exploring Azure, RAG, and intelligent agents for business insights.
-⚡ Fun fact: I started from accounting, now I make data make sense in business language.
+I also love working on machine learning projects, writing articles and contributing to research relating to ML/AI. My repository contains personal projects and projects i have helped some people work on.
 
-💼 Featured Projects
-📊 KPI Dashboard – Transforming performance metrics into strategic insights.
-🔍 Product Recommendation Model – Revealing customer buying patterns through association rules.
-⚙️ Streamlit Data Pipeline – Automating data cleaning and transformation with YAML.
-💬 RAG Chatbot for E-commerce – Enabling data-driven product query conversations.
-Time series forecasting with deep learning
+Currently exploring everything deep learning and MLops. I am open to collaboration and working on projects relating to data science and ML. feel free to connect with me.
