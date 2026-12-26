@@ -1,4 +1,4 @@
-# Hi there 👋, I'm **Jubril Ifekoya**.
+# Hi there 👋, I'm **Jubril Ifekoya**, AKA **Jay**.
 
 ## What I Do
 
@@ -53,3 +53,22 @@ I approach problems by combining analytical thinking, statistical reasoning, and
 **Development Environment**
 
 ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+
+
+## Some of the projects i have worked on entails:
+
+# AI/ML Engineering Projects:
+| Project Name | Project Objective | Project Link |
+|--------------|-------------------|--------------|
+| Understanding Language Modeling | Manual implementation of history of language models from LSTM achitecture to Transformers using pytorch, with streamlit interface for testing | https://github.com/dlifeofjay/Understanding-Language-Modelling |
+| Smart Travel Recommendation System | Uses scikit-learn classification model and apriori market basket analysis to recommend travel destination based on customer demographic and past data | https://github.com/dlifeofjay/Smart-Travel-Recommendation-System |
+| Temporal Representation Learning | It combines account level bank transactions and the Transformer Architecture to understand individual based representation for unsupervised learning purpose | https://github.com/dlifeofjay/Representation-Learning |
+| Readme Writer | A lightweight python project that combines existing repo and LLM from ollama to understand and write readme for python based projects | https://github.com/dlifeofjay/Readme-Writer |
+| AMLFootball App | A football simulation app that uses deep learning and AI to predict different match scenerios with it probability for 2 of europe top 5 leagues | https://github.com/dlifeofjay/AMLFootball-Evaluation |
+
+# Data Science Projects:
+| Project Name | Project Objective | Project Link |
+|--------------|-------------------|--------------|
+| Price Optimization | An optimization project that applies economics technique in knowing the best price to place on a product focused on profit maximization and without significant loss on demand | https://github.com/dlifeofjay/Price-Optimization |
+| Nigerian Hotel Customer Review Analysis | A competitive analysis project with the goal of understanding customer preferences and painpoint (Radisson Blu and Marriot Hotels). combines EDA and BERT model finetuning for sentiment classification | https://github.com/dlifeofjay/Customer-Review-DS-ML |
