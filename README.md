@@ -1,4 +1,4 @@
-# Hi there 👋, I'm **Jubril Ifekoya**, AKA **Jay**.
+# Hi there 👋, I'm **Jubril Ifekoya**, pka **Jay**.
 
 ## What I Do
 
@@ -77,3 +77,10 @@ I approach problems by combining analytical thinking, statistical reasoning, and
 | Air Quality | This project uses exploratory data analysis to investigate factors that might be contributing to the air quality of different area in salford university UK | https://github.com/dlifeofjay/Air_-Quality_DS |
 | Bank Fraud Detection | This uses statistical techniques and unsupervised machine learning model (isolation forest) to detect and understand factors contributing to bank fraudulent transactions | https://github.com/dlifeofjay/Fraud-detection_Isolation-Forest |
 
+The projects above are just a few examples of my work, focused on solving real-world problems, helping businesses make informed decisions, and driving business value.
+
+With a Bachelor's degree in Accounting, certifications from GoMyCode and Deloitte Forage, and ongoing studies in Financial Engineering at WorldQuant University, I bring both technical and business perspectives to the solutions I build.
+
+I'm open to collaborations, freelance opportunities, and interesting projects.
+
+**Reach me at:** jubrilifekoya@gmail.com
